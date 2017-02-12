@@ -6,5 +6,3 @@ Drag & drop a movie from your window manager into the viewport to load and play 
 - Mousewheel for zooming in / out
 - Drag & drop the movies image with left mouse button
 - Save a screenshot with right mouse button
-
-victorgiers.com
